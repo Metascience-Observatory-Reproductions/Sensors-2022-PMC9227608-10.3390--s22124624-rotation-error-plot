@@ -1,0 +1,6 @@
+rngdetect screen screen/rotation_error_deg.csv --deep --jobs 1   (CPU, rngdetect 0.1.0, main index)
+columns: ISSO_method, Proposed_method (150 values each, degrees, from extract_figure_points.py)
+result: 1 tier-1 hit
+  numpy_legacy:uniform, seed 5489, stream position 6911, 131 values, column ISSO_method rows 11-142 (0-based; dots 12-143)
+  fit: value = -0.900027 + 1.999976 * draw
+no hit for the column Proposed_method.
